@@ -146,10 +146,10 @@ flowchart TB
 
 | Компонент | Статус |
 |---|---|
-| ETL `churn-etl`, AutoML-обучение `churn-train`, инференс `churn-predict` | ✅ реализовано (`src/telecom_churn/`) |
-| Логирование метрик, параметров и артефакта в MLflow Tracking | ✅ реализовано |
-| Отчёт о дрейфе evidently + метрики инфраструктуры `churn-monitor` | ✅ реализовано |
-| CI: линтеры, pytest, сборка и проверка Docker-образа | ✅ реализовано (`.github/workflows/ci.yml`) |
-| Workflow `retrain.yml` с расписанием и запуском по дрейфу | 🔜 предлагается |
-| Валидация данных, quality gate, сравнение с champion | 🔜 предлагается |
-| MLflow Model Registry с alias `champion` / `challenger`, откат | 🔜 предлагается |
+| ETL `churn-etl`, AutoML-обучение `churn-train`, инференс `churn-predict` | Реализовано (`src/telecom_churn/`) |
+| Логирование метрик, параметров и артефакта в MLflow Tracking | Реализовано |
+| Отчёт о дрейфе evidently + метрики инфраструктуры `churn-monitor` | Реализовано |
+| CI: линтеры, pytest, сборка и проверка Docker-образа | Реализовано (`.github/workflows/ci.yml`) |
+| Workflow `retrain.yml` с расписанием и запуском по дрейфу | Предлагается |
+| Валидация данных, quality gate, сравнение с champion | Предлагается |
+| MLflow Model Registry с alias `champion` / `challenger`, откат | Предлагается |
